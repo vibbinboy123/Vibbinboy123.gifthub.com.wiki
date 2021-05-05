@@ -1,3 +1,5 @@
+git clone https://github.com/username/username.github.io
+
 Welcome to the Vibbinboy123.gifthub.com wiki!
 /*ando fixes start*/
 
